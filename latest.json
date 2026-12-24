@@ -1,12 +1,12 @@
 {
   "licensed": {
-    "version": "4.81.2",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v4.81.2/Nexora-Setup-4.81.2.exe",
-    "sha256": "1c57a92ea2e4afbf543328f86cbecad43d87787b01c8ee74c5b64d8cc635f20f",
-    "sizeBytes": 94558748,
-    "notes": "BOM on tabs: patches, valve and BOPP come into Block bottom and Lamination by themselves. A changed figure no longer covers the window. 2L and 3L Handle Bag. 34 ready routes. Lower table rows.",
-    "publishedAt": "2026-12-24T17:05:44Z",
-    "sig": "MEQCICtiHflrE6rmLFX7p/ejfZ5faJ1IydlHKxcoVAN3yNR1AiAAt1MM0veNW+MJvMxmWPlAoz6oUfgMh6F5aWRrSV+4GQ=="
+    "version": "4.81.3",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v4.81.3/Nexora-Setup-4.81.3.exe",
+    "sha256": "844e1d854bee04db1b7e15931eaa7b2663d1d56b8b3c4311041431e22f012d79",
+    "sizeBytes": 94686464,
+    "notes": "The route of the bag and of each part is picked by itself. Nexora AI knows processes and routes. The ink is worked out from the design on the 3D bag.",
+    "publishedAt": "2026-12-24T18:15:51Z",
+    "sig": "MEYCIQCgbyO2eSTzTVYrUHKFQwqV7jCqdW+G4RRm5AGh7Vv9dAIhAKBQZsKScVbRoX/nuPb5bENtN5DpKEs3RA94Qwfk9AuO"
   },
   "local": {
     "version": "3.66.7",
