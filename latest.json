@@ -1,12 +1,12 @@
 {
   "licensed": {
-    "version": "4.79.0",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v4.79.0/Nexora-Setup-4.79.0.exe",
-    "sha256": "f8ec162ab3ee0de8cd209bfb37035c1ecbbf9c111dafb4068ce4121671823bb4",
-    "sizeBytes": 94435373,
-    "notes": "Calculation Records find a bag by its specification; Nexora AI says who made or changed what; the starting set of groups, processes and routes where missing; an update offered after every sign-in; Close without saving asks first; an eye on every passcode",
-    "publishedAt": "2026-12-22T15:57:40Z",
-    "sig": "MEUCIEUtUXF5j4mGFLjRD3iLoumcpRr1dPbM+LPlqYxHEcl3AiEA+WsHQkz0sRXemK4hPyJ5fDvZcBY1U+V44LhCAhYMuOE="
+    "version": "4.80.0",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v4.80.0/Nexora-Setup-4.80.0.exe",
+    "sha256": "fcdf407c584c71430231f747e66d32bcd21d3beffea5110adf2df8a94247012e",
+    "sizeBytes": 94512804,
+    "notes": "The bag chosen by its drawing, the customer's design on the 3D bag, and the Flexi Calculation for laminated rolls, pouches and poly bags.",
+    "publishedAt": "2026-12-24T10:21:04Z",
+    "sig": "MEUCIQDNi7KuoMrn1vXCp20SLfpDIbKT/jqnMIL1q401wc6apgIgAK0UHXV67gwFNWxlXaLk5efPTwHr9YQ6RCYvf9UPJSI="
   },
   "local": {
     "version": "3.66.7",
