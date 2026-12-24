@@ -1,12 +1,12 @@
 {
   "licensed": {
-    "version": "4.81.0",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v4.81.0/Nexora-Setup-4.81.0.exe",
-    "sha256": "ee93d26545077c2aeb281b3de756943cc8daf7092fa7325bcb2f9cffd4899918",
-    "sizeBytes": 94548604,
-    "notes": "Non-woven Calculation; one calculation per company (Woven, Flexi or Non-woven), more from Nexora; date boxes corrected",
-    "publishedAt": "2026-12-24T13:34:00Z",
-    "sig": "MEYCIQCnP3drEqHdpxPdTtbYvGTTdL3YVcF1YqPhxcdIgbjgRgIhALwqcXOueh3uz7+hoGscPovMlkwA5E/wOFgNmroXYHpo"
+    "version": "4.81.1",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v4.81.1/Nexora-Setup-4.81.1.exe",
+    "sha256": "774ed8e553ab125bf49c6730e237d9d42ff0b3e820024b0ba8d049aed8eb5397",
+    "sizeBytes": 94548757,
+    "notes": "In the evening too, what a colleague saves comes to every computer by itself within 2 minutes; small screen corrections",
+    "publishedAt": "2026-12-24T14:24:30Z",
+    "sig": "MEUCIQCjKn9YAOWPn0Z6IFQETxJNse/YrSEizD3bt1wHVOQzYQIgKiRafYTeBhPPIEVHzRz5DJWz/CTyf5Yx53jRTwq1LmQ="
   },
   "local": {
     "version": "3.66.7",
