@@ -1,12 +1,12 @@
 {
   "licensed": {
-    "version": "4.81.1",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v4.81.1/Nexora-Setup-4.81.1.exe",
-    "sha256": "774ed8e553ab125bf49c6730e237d9d42ff0b3e820024b0ba8d049aed8eb5397",
-    "sizeBytes": 94548757,
-    "notes": "In the evening too, what a colleague saves comes to every computer by itself within 2 minutes; small screen corrections",
-    "publishedAt": "2026-12-24T14:30:34Z",
-    "sig": "MEQCIHWQkEUNkbh3+msbRq5M6sYEyGyf5NhT7yB9kHFUIjrxAiANwTkNOHvbreRwYs58opb7pkxn3rdNaYFN8lPc4sa23w=="
+    "version": "4.81.2",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v4.81.2/Nexora-Setup-4.81.2.exe",
+    "sha256": "1c57a92ea2e4afbf543328f86cbecad43d87787b01c8ee74c5b64d8cc635f20f",
+    "sizeBytes": 94558748,
+    "notes": "BOM on tabs: patches, valve and BOPP come into Block bottom and Lamination by themselves. A changed figure no longer covers the window. 2L and 3L Handle Bag. 34 ready routes. Lower table rows.",
+    "publishedAt": "2026-12-24T17:05:44Z",
+    "sig": "MEQCICtiHflrE6rmLFX7p/ejfZ5faJ1IydlHKxcoVAN3yNR1AiAAt1MM0veNW+MJvMxmWPlAoz6oUfgMh6F5aWRrSV+4GQ=="
   },
   "local": {
     "version": "3.66.7",
