@@ -5,8 +5,8 @@
     "sha256": "62303ae209a2abafe152820c2fe9b908ad531501e2a2e68fa5087d640323dcc7",
     "sizeBytes": 94875853,
     "notes": "FIBC Calculation: weight, cost and rate of a jumbo bag, in 3D. Handle, zipper, loop, valve and the rest are switched on by their drawing. Weight to GSM or micron in every calculation. Tape, lamination and coating recipes are picked by their code on the calculation, and the Woven cost shows before Save. A person who signed in the moment Nexora opened could find the sign-in window again: put right.",
-    "publishedAt": "2026-12-25T10:35:28Z",
-    "sig": "MEQCIHtsU0xkGArsMnFFjo9tq7IWZBzOgjOJb+5ga2voWORgAiB6uNBJl86mkkNbSvbByzEmEIdZrHPYWnT/YVn5EWDW0w=="
+    "publishedAt": "2026-12-25T12:00:49Z",
+    "sig": "MEYCIQCtYGKgVNZCg9djd0KDBLKyBv//SxCQx+ON1E4NXdFZcwIhALXfCfQBTJWAuIFjadskQpFsFoqpOxe8l4dW4gbAgC9N"
   },
   "local": {
     "version": "3.66.7",
