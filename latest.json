@@ -1,12 +1,12 @@
 {
   "licensed": {
-    "version": "4.82.0",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v4.82.0/Nexora-Setup-4.82.0.exe",
-    "sha256": "62303ae209a2abafe152820c2fe9b908ad531501e2a2e68fa5087d640323dcc7",
-    "sizeBytes": 94875853,
-    "notes": "FIBC Calculation: weight, cost and rate of a jumbo bag, in 3D. Handle, zipper, loop, valve and the rest are switched on by their drawing. Weight to GSM or micron in every calculation. Tape, lamination and coating recipes are picked by their code on the calculation, and the Woven cost shows before Save. A person who signed in the moment Nexora opened could find the sign-in window again: put right.",
-    "publishedAt": "2026-12-25T12:00:49Z",
-    "sig": "MEYCIQCtYGKgVNZCg9djd0KDBLKyBv//SxCQx+ON1E4NXdFZcwIhALXfCfQBTJWAuIFjadskQpFsFoqpOxe8l4dW4gbAgC9N"
+    "version": "4.82.1",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v4.82.1/Nexora-Setup-4.82.1.exe",
+    "sha256": "f6da2ed9c6dbf8b8b616e782a58f9860046dae2fcc835ad6a7ad03644e74bf25",
+    "sizeBytes": 94877125,
+    "notes": "Customers, Enquiry Records and Quotation Records: Edit, or a row, pressed just after a search now always opens, and the cursor stays in the window that opened.",
+    "publishedAt": "2026-12-25T14:20:27Z",
+    "sig": "MEUCIQC0Rmdp8ebA22eNTgyJnNZWeTW03Qyk6qrx/6VZ8eZFewIgAtADRykWL1q9ltEEuMtppMz1Ja6KQ3pCIwC6c2hQ0FY="
   },
   "local": {
     "version": "3.66.7",
