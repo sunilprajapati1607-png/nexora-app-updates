@@ -1,12 +1,12 @@
 {
   "licensed": {
-    "version": "4.81.4",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v4.81.4/Nexora-Setup-4.81.4.exe",
-    "sha256": "8d6292af35e4126d7f2d2df7a5347cbe80d9a9d24a0cb2d58b7037d549271ab2",
-    "sizeBytes": 94700565,
-    "notes": "A suggested BOM stage no longer turns blank. Nexora AI check: Fix it and Fix all, with a window where the recipe is typed, pressed or said, for a bag on tabs too. A structure you make yourself gets its route by itself. A stage without a process rate opens the window for it. The Nexora AI logo stands above its name.",
-    "publishedAt": "2026-12-25T04:01:07Z",
-    "sig": "MEUCIDmIokIYp2HVhMLKvBwEGjYsEgfdw2foPpquiJz7sLRNAiEA6zIKqYRGfv2BndmsESAjMY0LenDWJtQFkiB+xitnxdw="
+    "version": "4.82.0",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v4.82.0/Nexora-Setup-4.82.0.exe",
+    "sha256": "62303ae209a2abafe152820c2fe9b908ad531501e2a2e68fa5087d640323dcc7",
+    "sizeBytes": 94875853,
+    "notes": "FIBC Calculation: weight, cost and rate of a jumbo bag, in 3D. Handle, zipper, loop, valve and the rest are switched on by their drawing. Weight to GSM or micron in every calculation. Tape, lamination and coating recipes are picked by their code on the calculation, and the Woven cost shows before Save. A person who signed in the moment Nexora opened could find the sign-in window again: put right.",
+    "publishedAt": "2026-12-25T10:35:28Z",
+    "sig": "MEQCIHtsU0xkGArsMnFFjo9tq7IWZBzOgjOJb+5ga2voWORgAiB6uNBJl86mkkNbSvbByzEmEIdZrHPYWnT/YVn5EWDW0w=="
   },
   "local": {
     "version": "3.66.7",
