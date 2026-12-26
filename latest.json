@@ -1,12 +1,12 @@
 {
   "licensed": {
-    "version": "4.82.1",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v4.82.1/Nexora-Setup-4.82.1.exe",
-    "sha256": "f6da2ed9c6dbf8b8b616e782a58f9860046dae2fcc835ad6a7ad03644e74bf25",
-    "sizeBytes": 94877125,
-    "notes": "Customers, Enquiry Records and Quotation Records: Edit, or a row, pressed just after a search now always opens, and the cursor stays in the window that opened.",
-    "publishedAt": "2026-12-25T14:20:27Z",
-    "sig": "MEUCIQC0Rmdp8ebA22eNTgyJnNZWeTW03Qyk6qrx/6VZ8eZFewIgAtADRykWL1q9ltEEuMtppMz1Ja6KQ3pCIwC6c2hQ0FY="
+    "version": "4.83.0",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v4.83.0/Nexora-Setup-4.83.0.exe",
+    "sha256": "c34ff8b22f5f6bf4e8d2a4f738cd5a30b2cfe18109b37db28fd622e5ff20d9fa",
+    "sizeBytes": 94882799,
+    "notes": "Flexi Calculation: a blown film plant. LDPE, milky LDPE and HM film can be bought, or made in your own plant from a recipe with a code; the granules, the waste and the running cost an hour make its price, beside the price bought. A film without a recipe costs what it did.",
+    "publishedAt": "2026-12-26T14:27:10Z",
+    "sig": "MEUCIFHb1uSn/KG7Bfj0Z6NW4Zm7E240YxYdkH66kBYd2I5TAiEAqgXF8gXvCjc64TpcGC8fOU33iD0SDV0EjDBnM6NPJHA="
   },
   "local": {
     "version": "3.66.7",
