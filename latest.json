@@ -1,12 +1,12 @@
 {
   "licensed": {
-    "version": "4.83.0",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v4.83.0/Nexora-Setup-4.83.0.exe",
-    "sha256": "c34ff8b22f5f6bf4e8d2a4f738cd5a30b2cfe18109b37db28fd622e5ff20d9fa",
-    "sizeBytes": 94882799,
-    "notes": "Flexi Calculation: a blown film plant. LDPE, milky LDPE and HM film can be bought, or made in your own plant from a recipe with a code; the granules, the waste and the running cost an hour make its price, beside the price bought. A film without a recipe costs what it did.",
-    "publishedAt": "2026-12-26T14:27:10Z",
-    "sig": "MEUCIFHb1uSn/KG7Bfj0Z6NW4Zm7E240YxYdkH66kBYd2I5TAiEAqgXF8gXvCjc64TpcGC8fOU33iD0SDV0EjDBnM6NPJHA="
+    "version": "4.84.0",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v4.84.0/Nexora-Setup-4.84.0.exe",
+    "sha256": "02c06b7721ff127f53b58bb06bde32ea54392399c9d1669f53ea0c881d9a4e41",
+    "sizeBytes": 94894508,
+    "notes": "Nexora AI shows our tutorial video under a how-to answer, at the very place that shows it. Ask how do I make a BOM, or is there a video for this, in English, Gujarati or Hindi. The videos are in Hindi: Woven, Flexi, Non-woven and FIBC. No calculation changed.",
+    "publishedAt": "2026-12-29T04:06:19Z",
+    "sig": "MEUCIDQAk2cY5zokVbi6L0qosKiIY07LzBlTGNWltQBrz9qzAiEAmPd0aL2KHHqE9PTccPfvtzUwqsbvLta15ml7CeKL3n0="
   },
   "local": {
     "version": "3.66.7",
