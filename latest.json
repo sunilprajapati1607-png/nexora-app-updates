@@ -1,12 +1,12 @@
 {
   "licensed": {
-    "version": "4.84.0",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v4.84.0/Nexora-Setup-4.84.0.exe",
-    "sha256": "02c06b7721ff127f53b58bb06bde32ea54392399c9d1669f53ea0c881d9a4e41",
-    "sizeBytes": 94894508,
-    "notes": "Nexora AI shows our tutorial video under a how-to answer, at the very place that shows it. Ask how do I make a BOM, or is there a video for this, in English, Gujarati or Hindi. The videos are in Hindi: Woven, Flexi, Non-woven and FIBC. No calculation changed.",
-    "publishedAt": "2026-12-29T04:06:19Z",
-    "sig": "MEUCIDQAk2cY5zokVbi6L0qosKiIY07LzBlTGNWltQBrz9qzAiEAmPd0aL2KHHqE9PTccPfvtzUwqsbvLta15ml7CeKL3n0="
+    "version": "4.85.0",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v4.85.0/Nexora-Setup-4.85.0.exe",
+    "sha256": "905a33b629eb4783d6484ecd2596a9b94c8eb26080490d8697049b2fe03f8a25",
+    "sizeBytes": 94925252,
+    "notes": "Nexora AI teaches: how-to answers with the steps written, the guide, our video and channel; a small guide card at each window's first openings; your own AI language.",
+    "publishedAt": "2026-12-30T11:13:03Z",
+    "sig": "MEYCIQDepLMfMDQA1px7GOTVDEgBkKm4c4YIoyOi+6f3ws5oPgIhANDo5ChfSTCYGc8ef1cko9f0oRojTbCPmSuwZbZCFxU8"
   },
   "local": {
     "version": "3.66.7",
