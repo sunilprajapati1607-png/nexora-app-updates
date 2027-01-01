@@ -1,12 +1,12 @@
 {
   "licensed": {
-    "version": "5.0.1",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v5.0.1/Nexora-Setup-5.0.1.exe",
-    "sha256": "9d397725df99a9c3cf87c5e560795c30d1a16801e19ce273bd72188e708fcb04",
-    "sizeBytes": 94997143,
-    "notes": "Ready market prices for raw material and machines where you have none yet: a cost comes from the first bag. Put your own whenever you like. Prices you already have stay as they are.",
-    "publishedAt": "2027-01-01T11:37:48Z",
-    "sig": "MEQCIA+/I9e6HbDu7oGUtH47lPmqyALT5xUZIIIBcfe9z3ZVAiBIifoFZSh4kbxWxwNhdlVRq6Qt0nxxxbzqiH6xN2dFWg=="
+    "version": "5.1.0",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v5.1.0/Nexora-Setup-5.1.0.exe",
+    "sha256": "9fceb2e8cbabe0721cc6bf0acd1c2aee8b48a2f81f1a6a45f2ac8ffc1cd0af02",
+    "sizeBytes": 95012731,
+    "notes": "The Woven Calculation on one screen: the drawings, sizes and GSM on the left, each with a box and a slider; the bag in the middle; the selling rate and the weight on the right. What is seldom changed stands under More. Light and dark, on large and small screens. Weight, cost and rate are worked out as before.",
+    "publishedAt": "2027-01-01T14:42:04Z",
+    "sig": "MEYCIQDq5sPwmR1EP5QdoJyYH+HeASHCKK1EeuCHK1e/EQO9zQIhAKIXkAcdVJaXhoir6GZEeZ9gTi5s9WyPIDTbcsZvFC+8"
   },
   "local": {
     "version": "3.66.7",
