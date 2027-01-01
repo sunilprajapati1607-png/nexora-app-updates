@@ -1,12 +1,12 @@
 {
   "licensed": {
-    "version": "4.85.0",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v4.85.0/Nexora-Setup-4.85.0.exe",
-    "sha256": "905a33b629eb4783d6484ecd2596a9b94c8eb26080490d8697049b2fe03f8a25",
-    "sizeBytes": 94925252,
-    "notes": "Nexora AI teaches: how-to answers with the steps written, the guide, our video and channel; a small guide card at each window's first openings; your own AI language.",
-    "publishedAt": "2026-12-30T11:13:03Z",
-    "sig": "MEYCIQDepLMfMDQA1px7GOTVDEgBkKm4c4YIoyOi+6f3ws5oPgIhANDo5ChfSTCYGc8ef1cko9f0oRojTbCPmSuwZbZCFxU8"
+    "version": "5.0.0",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v5.0.0/Nexora-Setup-5.0.0.exe",
+    "sha256": "f985c1bc35b18f047538eee9b5b6699d3a2466f6703d5867b63748111ad820ac",
+    "sizeBytes": 94988147,
+    "notes": "A new look for the whole software: start from ready bags with their price, the bag large in the middle, a calm dashboard. Calculations are unchanged.",
+    "publishedAt": "2027-01-01T09:15:11Z",
+    "sig": "MEQCIDwujSWIcgzD+h1JaJknFdqS2qo+z9zv002N3fFlpajKAiAXWdXC3a6ycXA6FXiC7qvE2UodbdG3J3B0RPi6EI/Fqw=="
   },
   "local": {
     "version": "3.66.7",
