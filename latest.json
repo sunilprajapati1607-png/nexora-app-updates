@@ -1,12 +1,12 @@
 {
   "licensed": {
-    "version": "5.0.0",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v5.0.0/Nexora-Setup-5.0.0.exe",
-    "sha256": "f985c1bc35b18f047538eee9b5b6699d3a2466f6703d5867b63748111ad820ac",
-    "sizeBytes": 94988147,
-    "notes": "A new look for the whole software: start from ready bags with their price, the bag large in the middle, a calm dashboard. Calculations are unchanged.",
-    "publishedAt": "2027-01-01T09:15:11Z",
-    "sig": "MEQCIDwujSWIcgzD+h1JaJknFdqS2qo+z9zv002N3fFlpajKAiAXWdXC3a6ycXA6FXiC7qvE2UodbdG3J3B0RPi6EI/Fqw=="
+    "version": "5.0.1",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v5.0.1/Nexora-Setup-5.0.1.exe",
+    "sha256": "9d397725df99a9c3cf87c5e560795c30d1a16801e19ce273bd72188e708fcb04",
+    "sizeBytes": 94997143,
+    "notes": "Ready market prices for raw material and machines where you have none yet: a cost comes from the first bag. Put your own whenever you like. Prices you already have stay as they are.",
+    "publishedAt": "2027-01-01T11:37:48Z",
+    "sig": "MEQCIA+/I9e6HbDu7oGUtH47lPmqyALT5xUZIIIBcfe9z3ZVAiBIifoFZSh4kbxWxwNhdlVRq6Qt0nxxxbzqiH6xN2dFWg=="
   },
   "local": {
     "version": "3.66.7",
