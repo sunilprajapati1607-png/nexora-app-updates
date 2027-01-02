@@ -1,12 +1,12 @@
 {
   "licensed": {
-    "version": "5.4.0",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v5.4.0/Nexora-Setup-5.4.0.exe",
-    "sha256": "7eb2e016f50902def8cb40e456a1a0951152add28409cc65ae0d4d474ade5fa7",
-    "sizeBytes": 95051255,
-    "notes": "Quotation is on from the start, and Make quotation stands on every calculation (Woven, Flexi, Non-woven, FIBC) and on the BOM. Weight and cost are worked out as before.",
-    "publishedAt": "2027-01-02T08:10:28Z",
-    "sig": "MEUCIAlmy4FmDmpcvKfPrqwGmhwsuy6KPWwm4hTHC5z1ov3YAiEAlDPY26Xv7UTGgWZpjA96mIzto7C++RjuK7n6oiz+1kk="
+    "version": "5.4.1",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v5.4.1/Nexora-Setup-5.4.1.exe",
+    "sha256": "8af823641e98c6f7465401d766179dde562978864d1163d3b333e3ad5fca5d5d",
+    "sizeBytes": 95052427,
+    "notes": "Quotation opens in the phone view, with its total, Preview and Save at the foot. A print made on a phone is no longer cut after the first page. Weight and cost are worked out as before.",
+    "publishedAt": "2027-01-02T10:42:25Z",
+    "sig": "MEQCICc2t+dlmCSbh5/x99W/JktZOM8bwhCQxMpPPhzAZ1nrAiBap5t0l4fOd5hgcS2t7fJYtONJbyHNisOGxMeRWiZfGg=="
   },
   "local": {
     "version": "3.66.7",
