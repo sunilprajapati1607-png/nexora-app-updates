@@ -1,12 +1,12 @@
 {
   "licensed": {
-    "version": "5.2.0",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v5.2.0/Nexora-Setup-5.2.0.exe",
-    "sha256": "ae504b628ec7c5374ae5a5f787d4e3bd6963c9233033ec14e8583317092e51eb",
-    "sizeBytes": 95041432,
-    "notes": "Flexi, Non-woven and FIBC on one screen, as Woven. Bag weight on the first screen, and the mouse wheel over a box changes its figure. On a phone: new calculation, saved ones, edit, and tape, lamination and coating recipes. Sign-in on a phone asks the company once. The phone and the computer no longer sign each other out. Weight, cost and rate are worked out as before.",
-    "publishedAt": "2027-01-02T04:39:02Z",
-    "sig": "MEUCIGGk/XLv1lh2VKors54pEn9yfeIdlGGN1fEP+QE1fee4AiEA4myyVUR5bSMlRAd7SFoEdKfPjK3tuDWdtCuk9mSqZCs="
+    "version": "5.3.0",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v5.3.0/Nexora-Setup-5.3.0.exe",
+    "sha256": "189ae4fb630ae3e6290b8cbf1820484c29e5249c354036f37221db3702d44d65",
+    "sizeBytes": 95041105,
+    "notes": "Ready Bags in the menu and at the top of every calculation; the figures on the classic screen's cards can be read again; on a phone, a large Mobile view button brings the phone view back.",
+    "publishedAt": "2027-01-02T05:33:44Z",
+    "sig": "MEYCIQDVuAKq473+dCFovbVv7q8jStLu8QfSPxVH3HVfFtA0JAIhANSlWigDxBgRUBxN9of5J5m+hjJsNxv4G+JMMIVC0Nla"
   },
   "local": {
     "version": "3.66.7",
