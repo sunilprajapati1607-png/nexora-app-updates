@@ -1,12 +1,12 @@
 {
   "licensed": {
-    "version": "5.3.0",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v5.3.0/Nexora-Setup-5.3.0.exe",
-    "sha256": "189ae4fb630ae3e6290b8cbf1820484c29e5249c354036f37221db3702d44d65",
-    "sizeBytes": 95041105,
-    "notes": "Ready Bags in the menu and at the top of every calculation; the figures on the classic screen's cards can be read again; on a phone, a large Mobile view button brings the phone view back.",
-    "publishedAt": "2027-01-02T05:33:44Z",
-    "sig": "MEYCIQDVuAKq473+dCFovbVv7q8jStLu8QfSPxVH3HVfFtA0JAIhANSlWigDxBgRUBxN9of5J5m+hjJsNxv4G+JMMIVC0Nla"
+    "version": "5.3.1",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v5.3.1/Nexora-Setup-5.3.1.exe",
+    "sha256": "b3bdd940b02aaf2bc19b6122c20c4548dd71bad91a3e8fa954f0c52d8e3ef220",
+    "sizeBytes": 95044222,
+    "notes": "Woven calculation: Bottom fold and Hemming have a No, and a chosen side is taken off by pressing it again. Weight and cost are worked out as before.",
+    "publishedAt": "2027-01-02T07:02:39Z",
+    "sig": "MEQCIB/9ZIPVQGhdL2s4BsfzAWS2Ahpq1BbblTrqR0VQBWOVAiAXO1paec65ccK3w8D0CNp+eKaTcHaX8Ah4eVM5Y5EEeA=="
   },
   "local": {
     "version": "3.66.7",
