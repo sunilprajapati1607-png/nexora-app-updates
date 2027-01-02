@@ -1,12 +1,12 @@
 {
   "licensed": {
-    "version": "5.1.0",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v5.1.0/Nexora-Setup-5.1.0.exe",
-    "sha256": "9fceb2e8cbabe0721cc6bf0acd1c2aee8b48a2f81f1a6a45f2ac8ffc1cd0af02",
-    "sizeBytes": 95012731,
-    "notes": "The Woven Calculation on one screen: the drawings, sizes and GSM on the left, each with a box and a slider; the bag in the middle; the selling rate and the weight on the right. What is seldom changed stands under More. Light and dark, on large and small screens. Weight, cost and rate are worked out as before.",
-    "publishedAt": "2027-01-01T14:42:04Z",
-    "sig": "MEYCIQDq5sPwmR1EP5QdoJyYH+HeASHCKK1EeuCHK1e/EQO9zQIhAKIXkAcdVJaXhoir6GZEeZ9gTi5s9WyPIDTbcsZvFC+8"
+    "version": "5.2.0",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v5.2.0/Nexora-Setup-5.2.0.exe",
+    "sha256": "ae504b628ec7c5374ae5a5f787d4e3bd6963c9233033ec14e8583317092e51eb",
+    "sizeBytes": 95041432,
+    "notes": "Flexi, Non-woven and FIBC on one screen, as Woven. Bag weight on the first screen, and the mouse wheel over a box changes its figure. On a phone: new calculation, saved ones, edit, and tape, lamination and coating recipes. Sign-in on a phone asks the company once. The phone and the computer no longer sign each other out. Weight, cost and rate are worked out as before.",
+    "publishedAt": "2027-01-02T04:39:02Z",
+    "sig": "MEUCIGGk/XLv1lh2VKors54pEn9yfeIdlGGN1fEP+QE1fee4AiEA4myyVUR5bSMlRAd7SFoEdKfPjK3tuDWdtCuk9mSqZCs="
   },
   "local": {
     "version": "3.66.7",
