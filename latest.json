@@ -1,12 +1,12 @@
 {
   "licensed": {
-    "version": "5.3.1",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v5.3.1/Nexora-Setup-5.3.1.exe",
-    "sha256": "b3bdd940b02aaf2bc19b6122c20c4548dd71bad91a3e8fa954f0c52d8e3ef220",
-    "sizeBytes": 95044222,
-    "notes": "Woven calculation: Bottom fold and Hemming have a No, and a chosen side is taken off by pressing it again. Weight and cost are worked out as before.",
-    "publishedAt": "2027-01-02T07:02:39Z",
-    "sig": "MEQCIB/9ZIPVQGhdL2s4BsfzAWS2Ahpq1BbblTrqR0VQBWOVAiAXO1paec65ccK3w8D0CNp+eKaTcHaX8Ah4eVM5Y5EEeA=="
+    "version": "5.4.0",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-app-updates/releases/download/v5.4.0/Nexora-Setup-5.4.0.exe",
+    "sha256": "7eb2e016f50902def8cb40e456a1a0951152add28409cc65ae0d4d474ade5fa7",
+    "sizeBytes": 95051255,
+    "notes": "Quotation is on from the start, and Make quotation stands on every calculation (Woven, Flexi, Non-woven, FIBC) and on the BOM. Weight and cost are worked out as before.",
+    "publishedAt": "2027-01-02T08:10:28Z",
+    "sig": "MEUCIAlmy4FmDmpcvKfPrqwGmhwsuy6KPWwm4hTHC5z1ov3YAiEAlDPY26Xv7UTGgWZpjA96mIzto7C++RjuK7n6oiz+1kk="
   },
   "local": {
     "version": "3.66.7",
